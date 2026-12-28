@@ -8,24 +8,24 @@
 
 ---
 
-## 🔥 最新一期：2026-12-28（第 003 期）
+## 🔥 最新一期：2026-12-29（第 004 期）
 
-**今日开源风向**：苹果开源 `Depth Pro 2`（最小 97MB 米制单目深度，注意仅非商业科研许可）、Hugging Face 实验 `pybot`（纯 Python `if-else` 规则打平 3 亿参数小模型）、NVIDIA `Warp` 可微 GPU 仿真（Mac 仅 CPU）；同时独立开发者刚需 Skill 爆发：`MuseLink` 远程操控 Windows、`pm-skills` 产品验证、`ai-minigame-publisher` 13 平台小游戏发布与 `translate-book` 8 子智能体整书翻译。
+**今日开源风向**：全天候编码 Agent 与上线排雷成为焦点——`Kettu` 支持 9 屏调度 50 款编程 Agent 并手机远程审批，`sleepytoken` 专门在夜间把快过期的 AI 订阅额度变成项目草稿，`app-store-compliance` 内置 128 类 App Store / Google Play 拒审体检规则，`sentinel-lint` 离线扫描 MCP 与 Agent 指令隐患；另有 `Pomerado` 把无 API 网站炼成 MCP、`agent-sprite-forge` 1.0 直出可玩游戏与 `LiveContainer` 突破 iOS 免费自签限制。
 
 | # | 开源项目 | Stars | 一句话简介 | 社区评测与演示 |
 | :-: | :--- | :---: | :--- | :---: |
-| 01 | **[apple-aiml-research/ml-depth-pro-2](https://github.com/apple-aiml-research/ml-depth-pro-2)** | ★ 1.2k | 苹果开源的米制单目深度估计模型，最小 97MB，普通摄像头即可估算空间深度（仅非商业科研）。 | [社区解读 →](https://gitlike.app/repo/apple-aiml-research/ml-depth-pro-2) |
-| 02 | **[huggingface/pybot](https://github.com/huggingface/pybot)** | ★ 1.4k | 零权重纯 Python 规则聊天机器人，盲测打平 SmolLM-360M-Instruct。 | [社区解读 →](https://gitlike.app/repo/huggingface/pybot) |
-| 03 | **[NVIDIA/warp](https://github.com/NVIDIA/warp)** | ★ 8.1k | Python 函数即时编译为可微 CPU/GPU 内核的物理仿真框架（Mac 仅 CPU）。 | [社区解读 →](https://gitlike.app/repo/NVIDIA/warp) |
-| 04 | **[Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)** | ★ 962 | 通过 Tailscale / Cloudflare Tunnel 让 Muse 远程操控 Windows 本地文件与命令。 | [社区解读 →](https://gitlike.app/repo/Aenvo/MuseLink) |
-| 05 | **[TencentCloud/Octop](https://github.com/TencentCloud/Octop)** | ★ 14.1k | 腾讯云开源的私有化多用户多智能体平台，打通微信/QQ/飞书/钉钉/Telegram。 | [社区解读 →](https://gitlike.app/repo/TencentCloud/Octop) |
-| 06 | **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** | ★ 10.0k | 覆盖建模、材质、灯光、骨骼到引擎导出的 94+ Blender MCP 技能包。 | [社区解读 →](https://gitlike.app/repo/arjun988/blender-skills) |
-| 07 | **[thesysdev/openui](https://github.com/thesysdev/openui)** | ★ 27.4k | 生成式 UI 开源标准，流式输出可交互组件，较 JSON 省 67% Token。 | [社区解读 →](https://gitlike.app/repo/thesysdev/openui) |
-| 08 | **[phuryn/pm-skills](https://github.com/phuryn/pm-skills)** | ★ 29.0k | 含 72 个产品经理 Skills、9 个插件和 42 套工作流，覆盖调研定价与增长。 | [社区解读 →](https://gitlike.app/repo/phuryn/pm-skills) |
-| 09 | **[paipiange2/ai-minigame-publisher](https://github.com/paipiange2/ai-minigame-publisher)** | ★ 136 | 覆盖国内外 13 个小游戏发布入口的 Skill，7 平台支持确认后自动提审。 | [社区解读 →](https://gitlike.app/repo/paipiange2/ai-minigame-publisher) |
-| 10 | **[deusyu/translate-book](https://github.com/deusyu/translate-book)** | ★ 2.6k | 支持 PDF/Word/EPUB/Markdown 的 8 子智能体并发整书翻译 Skill。 | [社区解读 →](https://gitlike.app/repo/deusyu/translate-book) |
+| 01 | **[KettuAI/Kettu](https://github.com/KettuAI/Kettu)** | ★ 3.2k | 支持 9 屏调度 50 款 AI 编程 Agent 与手机远程审批的开源工作台。 | [社区解读 →](https://gitlike.app/repo/KettuAI/Kettu) |
+| 02 | **[erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)** | ★ 2.9k | 夜间利用闲置 AI 订阅额度，自动读取笔记生成规格并由 Agent 接力搭草稿。 | [社区解读 →](https://gitlike.app/repo/erkamyaman/sleepytoken) |
+| 03 | **[mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)** | ★ 12.4k | 收录 128 类 App Store 与 Google Play 高频拒审规则的送审前自动体检工具。 | [社区解读 →](https://gitlike.app/repo/mjmirza/app-store-compliance) |
+| 04 | **[draarivpatel-ui/sentinel-lint](https://github.com/draarivpatel-ui/sentinel-lint)** | ★ 3 | 零依赖离线扫描 GitHub Actions、MCP 配置与 AI Agent 指令安全隐患的工具。 | [社区解读 →](https://gitlike.app/repo/draarivpatel-ui/sentinel-lint) |
+| 05 | **[Pomerado/pomerado](https://github.com/Pomerado/pomerado)** | ★ 2.0k | YC 开源工具，通过真实浏览器探索将无 API 网站封装为稳定可复用的 MCP 工具。 | [社区解读 →](https://gitlike.app/repo/Pomerado/pomerado) |
+| 06 | **[andrew-babo/muse4ai](https://github.com/andrew-babo/muse4ai)** | ★ 2.9k | MIT 开源桌面应用，为 Muse 账号赋予持久身份、记忆、技能与本地文件留档。 | [社区解读 →](https://gitlike.app/repo/andrew-babo/muse4ai) |
+| 07 | **[sol1560/Captae](https://github.com/sol1560/Captae)** | ★ 2.7k | 全平台开源视频下载与媒体库，带浏览器插件与 MCP Server 接口。 | [社区解读 →](https://gitlike.app/repo/sol1560/Captae) |
+| 08 | **[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** | ★ 9.6k | AI 2D 游戏素材与整作生成 Skill，1.0 版可直接输出浏览器可玩游戏。 | [社区解读 →](https://gitlike.app/repo/0x0funky/agent-sprite-forge) |
+| 09 | **[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)** | ★ 7.4k | 含 133 套科普频道模板的代码驱动 1080p 解说视频生成 Skill。 | [社区解读 →](https://gitlike.app/repo/doorlessai/explainer-video) |
+| 10 | **[LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer)** | ★ 16.1k | 免越狱 iOS 应用容器，单次自签名额即可多开运行多个 IPA 并自动续签。 | [社区解读 →](https://gitlike.app/repo/LiveContainer/LiveContainer) |
 
-👉 **查看 2026-12-28 当日主编专栏与完整去重榜单**：[https://gitlike.app/daily/2026-12-28](https://gitlike.app/daily/2026-12-28)
+👉 **查看 2026-12-29 当日主编专栏与完整去重榜单**：[https://gitlike.app/daily/2026-12-29](https://gitlike.app/daily/2026-12-29)
 
 ---
 
@@ -37,6 +37,7 @@
 
 ## 📚 历史归档
 
+- [2026-12-29（第 004 期）](./archive/2026-12/2026-12-29.md) — 手机遥控编码 Agent、送审排雷与无 API 网站变 MCP（10 个精选项目）
 - [2026-12-28（第 003 期）](./archive/2026-12/2026-12-28.md) — 苹果 97MB 空间深度、纯规则打平小模型与产品 Skill（10 个精选项目）
 - [2026-12-27（第 002 期）](./archive/2026-12/2026-12-27.md) — Agent 联网与基础设施 & 原生工具替代（10 个精选项目）
 - [2026-12-26（第 001 期）](./archive/2026-12/2026-12-26.md) — AI 编程降本提效 & Agent 原生工作流（10 个精选项目）
