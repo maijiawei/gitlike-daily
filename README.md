@@ -8,24 +8,24 @@
 
 ---
 
-## 🔥 最新一期：2026-12-29（第 004 期）
+## 🔥 最新一期：2026-12-30（第 005 期）
 
-**今日开源风向**：全天候编码 Agent 与上线排雷成为焦点——`Kettu` 支持 9 屏调度 50 款编程 Agent 并手机远程审批，`sleepytoken` 专门在夜间把快过期的 AI 订阅额度变成项目草稿，`app-store-compliance` 内置 128 类 App Store / Google Play 拒审体检规则，`sentinel-lint` 离线扫描 MCP 与 Agent 指令隐患；另有 `Pomerado` 把无 API 网站炼成 MCP、`agent-sprite-forge` 1.0 直出可玩游戏与 `LiveContainer` 突破 iOS 免费自签限制。
+**今日开源风向**：`cursor/plugins`（含爆火的 `pstack`）与字节 `DeerFlow` 把单兵 Vibe Coding 推向多 Agent 协作与沙箱交付；Meta `Stem Fission`（MIT、最小 4G 显存）和 `OpenBMB/VoxCPM`（9 种中文方言、Apache-2.0）将商用级音视频模型下放到消费级显卡，而 482B 的 `MAGI-2` 则用 965GB 权重提醒大家看清本地门槛；另有 `lieflat-less-ai-tone`、`papercraft`、`tinydroid`（25MB 均值跑安卓）与高风险但热议度拉满的纯 Rust 微信协议客户端 `agent-wechat`。
 
 | # | 开源项目 | Stars | 一句话简介 | 社区评测与演示 |
 | :-: | :--- | :---: | :--- | :---: |
-| 01 | **[KettuAI/Kettu](https://github.com/KettuAI/Kettu)** | ★ 3.2k | 支持 9 屏调度 50 款 AI 编程 Agent 与手机远程审批的开源工作台。 | [社区解读 →](https://gitlike.app/repo/KettuAI/Kettu) |
-| 02 | **[erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)** | ★ 2.9k | 夜间利用闲置 AI 订阅额度，自动读取笔记生成规格并由 Agent 接力搭草稿。 | [社区解读 →](https://gitlike.app/repo/erkamyaman/sleepytoken) |
-| 03 | **[mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)** | ★ 12.4k | 收录 128 类 App Store 与 Google Play 高频拒审规则的送审前自动体检工具。 | [社区解读 →](https://gitlike.app/repo/mjmirza/app-store-compliance) |
-| 04 | **[draarivpatel-ui/sentinel-lint](https://github.com/draarivpatel-ui/sentinel-lint)** | ★ 3 | 零依赖离线扫描 GitHub Actions、MCP 配置与 AI Agent 指令安全隐患的工具。 | [社区解读 →](https://gitlike.app/repo/draarivpatel-ui/sentinel-lint) |
-| 05 | **[Pomerado/pomerado](https://github.com/Pomerado/pomerado)** | ★ 2.0k | YC 开源工具，通过真实浏览器探索将无 API 网站封装为稳定可复用的 MCP 工具。 | [社区解读 →](https://gitlike.app/repo/Pomerado/pomerado) |
-| 06 | **[andrew-babo/muse4ai](https://github.com/andrew-babo/muse4ai)** | ★ 2.9k | MIT 开源桌面应用，为 Muse 账号赋予持久身份、记忆、技能与本地文件留档。 | [社区解读 →](https://gitlike.app/repo/andrew-babo/muse4ai) |
-| 07 | **[sol1560/Captae](https://github.com/sol1560/Captae)** | ★ 2.7k | 全平台开源视频下载与媒体库，带浏览器插件与 MCP Server 接口。 | [社区解读 →](https://gitlike.app/repo/sol1560/Captae) |
-| 08 | **[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** | ★ 9.6k | AI 2D 游戏素材与整作生成 Skill，1.0 版可直接输出浏览器可玩游戏。 | [社区解读 →](https://gitlike.app/repo/0x0funky/agent-sprite-forge) |
-| 09 | **[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)** | ★ 7.4k | 含 133 套科普频道模板的代码驱动 1080p 解说视频生成 Skill。 | [社区解读 →](https://gitlike.app/repo/doorlessai/explainer-video) |
-| 10 | **[LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer)** | ★ 16.1k | 免越狱 iOS 应用容器，单次自签名额即可多开运行多个 IPA 并自动续签。 | [社区解读 →](https://gitlike.app/repo/LiveContainer/LiveContainer) |
+| 01 | **[cursor/plugins](https://github.com/cursor/plugins)** | ★ 30.5k | Cursor 官方插件规范与 `pstack` 等通用 `SKILL.md` 技能包，可跨 Codex 复用。 | [社区解读 →](https://gitlike.app/repo/cursor/plugins) |
+| 02 | **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** | ★ 87.5k | 字节开源长程 SuperAgent 框架（MIT），带独立 Docker 沙箱与多模型混接。 | [社区解读 →](https://gitlike.app/repo/bytedance/deer-flow) |
+| 03 | **[openartifactsai/open-artifacts](https://github.com/openartifactsai/open-artifacts)** | ★ 2.3k | 开源本地文件化 Artifact 工作台，`podcast-digest` 可自动截 PPT 精编播客。 | [社区解读 →](https://gitlike.app/repo/openartifactsai/open-artifacts) |
+| 04 | **[facebookresearch/stem-fission](https://github.com/facebookresearch/stem-fission)** | ★ 536 | Meta MIT 开源音频四轨分离与去混响模型，轻量版 4G 显存可本地运行。 | [社区解读 →](https://gitlike.app/repo/facebookresearch/stem-fission) |
+| 05 | **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** | ★ 46.2k | 支持 30 国语言、9 种中文方言与情绪标签的开源 TTS（Apache-2.0）。 | [社区解读 →](https://gitlike.app/repo/OpenBMB/VoxCPM) |
+| 06 | **[SandAI-org/MAGI-2](https://github.com/SandAI-org/MAGI-2)** | ★ 669 | 482B 参数原生音画同步视频生成模型，16 步直出 720p（原版需 965GB 权重）。 | [社区解读 →](https://gitlike.app/repo/SandAI-org/MAGI-2) |
+| 07 | **[larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)** | ★ 11.6k | 基于 520 万字中文语料统计的去 AI 味 Skill，主打具体动作替代抒情空话。 | [社区解读 →](https://gitlike.app/repo/larashero3-dotcom/lieflat-less-ai-tone) |
+| 08 | **[xikhar/papercraft](https://github.com/xikhar/papercraft)** | ★ 5.5k | 纯代码生成立体纸艺 3D 交互场景与动画的 Skill，含程序合成翻折音效。 | [社区解读 →](https://gitlike.app/repo/xikhar/papercraft) |
+| 09 | **[zhinea/tinydroid](https://github.com/zhinea/tinydroid)** | ★ 2.3k | 免虚拟机单进程运行 Android 11 的轻量兼容层，实测平均仅占 25MB 内存。 | [社区解读 →](https://gitlike.app/repo/zhinea/tinydroid) |
+| 10 | **[thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)** | ★ 5.2k | 纯 Rust 复刻微信协议的独立客户端与 CLI/API（非官方有封号风险，慎用主力号）。 | [社区解读 →](https://gitlike.app/repo/thisnick/agent-wechat) |
 
-👉 **查看 2026-12-29 当日主编专栏与完整去重榜单**：[https://gitlike.app/daily/2026-12-29](https://gitlike.app/daily/2026-12-29)
+👉 **查看 2026-12-30 当日主编专栏与完整去重榜单**：[https://gitlike.app/daily/2026-12-30](https://gitlike.app/daily/2026-12-30)
 
 ---
 
@@ -37,6 +37,7 @@
 
 ## 📚 历史归档
 
+- [2026-12-30（第 005 期）](./archive/2026-12/2026-12-30.md) — pstack 软件工厂、50MB 跑安卓与大厂开源音视频模型的两副面孔（10 个精选项目）
 - [2026-12-29（第 004 期）](./archive/2026-12/2026-12-29.md) — 手机遥控编码 Agent、送审排雷与无 API 网站变 MCP（10 个精选项目）
 - [2026-12-28（第 003 期）](./archive/2026-12/2026-12-28.md) — 苹果 97MB 空间深度、纯规则打平小模型与产品 Skill（10 个精选项目）
 - [2026-12-27（第 002 期）](./archive/2026-12/2026-12-27.md) — Agent 联网与基础设施 & 原生工具替代（10 个精选项目）
