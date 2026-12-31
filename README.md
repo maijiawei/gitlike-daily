@@ -8,24 +8,24 @@
 
 ---
 
-## 🔥 最新一期：2026-12-30（第 005 期）
+## 🔥 最新一期：2026-12-31（第 006 期）
 
-**今日开源风向**：`cursor/plugins`（含爆火的 `pstack`）与字节 `DeerFlow` 把单兵 Vibe Coding 推向多 Agent 协作与沙箱交付；Meta `Stem Fission`（MIT、最小 4G 显存）和 `OpenBMB/VoxCPM`（9 种中文方言、Apache-2.0）将商用级音视频模型下放到消费级显卡，而 482B 的 `MAGI-2` 则用 965GB 权重提醒大家看清本地门槛；另有 `lieflat-less-ai-tone`、`papercraft`、`tinydroid`（25MB 均值跑安卓）与高风险但热议度拉满的纯 Rust 微信协议客户端 `agent-wechat`。
+**今日开源风向**：岁末开源聚焦“工程反直觉”——土豆姐 `poteto/noodle` 抛弃多 Agent 自由群聊、用 Go 明文状态机通宵跑软件工厂；Telegram `TinyASR` 把 75 语种语音识别压到 34MB 离线可跑，面壁 `MiniCPM-o 5.5` 让原生全双工“边看边听边调工具”跑进 M4 iPad；另有 Rust+V8 极速无头浏览器 `Obscura`、视频即代码引擎 `raea`、带 AI 混音说明书的 CC0 音效库 `SFX Kit`、安卓免 Root 跑 Win11 的 `PocketNT`、纯自举语言 `Ichor`、专烧 AI 黑客 41 亿 Token 的假迷宫 `Trapman` 与 Win11 去臃肿神器 `Win11Debloat`。
 
 | # | 开源项目 | Stars | 一句话简介 | 社区评测与演示 |
 | :-: | :--- | :---: | :--- | :---: |
-| 01 | **[cursor/plugins](https://github.com/cursor/plugins)** | ★ 30.5k | Cursor 官方插件规范与 `pstack` 等通用 `SKILL.md` 技能包，可跨 Codex 复用。 | [社区解读 →](https://gitlike.app/repo/cursor/plugins) |
-| 02 | **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** | ★ 87.5k | 字节开源长程 SuperAgent 框架（MIT），带独立 Docker 沙箱与多模型混接。 | [社区解读 →](https://gitlike.app/repo/bytedance/deer-flow) |
-| 03 | **[openartifactsai/open-artifacts](https://github.com/openartifactsai/open-artifacts)** | ★ 2.3k | 开源本地文件化 Artifact 工作台，`podcast-digest` 可自动截 PPT 精编播客。 | [社区解读 →](https://gitlike.app/repo/openartifactsai/open-artifacts) |
-| 04 | **[facebookresearch/stem-fission](https://github.com/facebookresearch/stem-fission)** | ★ 536 | Meta MIT 开源音频四轨分离与去混响模型，轻量版 4G 显存可本地运行。 | [社区解读 →](https://gitlike.app/repo/facebookresearch/stem-fission) |
-| 05 | **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** | ★ 46.2k | 支持 30 国语言、9 种中文方言与情绪标签的开源 TTS（Apache-2.0）。 | [社区解读 →](https://gitlike.app/repo/OpenBMB/VoxCPM) |
-| 06 | **[SandAI-org/MAGI-2](https://github.com/SandAI-org/MAGI-2)** | ★ 669 | 482B 参数原生音画同步视频生成模型，16 步直出 720p（原版需 965GB 权重）。 | [社区解读 →](https://gitlike.app/repo/SandAI-org/MAGI-2) |
-| 07 | **[larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)** | ★ 11.6k | 基于 520 万字中文语料统计的去 AI 味 Skill，主打具体动作替代抒情空话。 | [社区解读 →](https://gitlike.app/repo/larashero3-dotcom/lieflat-less-ai-tone) |
-| 08 | **[xikhar/papercraft](https://github.com/xikhar/papercraft)** | ★ 5.5k | 纯代码生成立体纸艺 3D 交互场景与动画的 Skill，含程序合成翻折音效。 | [社区解读 →](https://gitlike.app/repo/xikhar/papercraft) |
-| 09 | **[zhinea/tinydroid](https://github.com/zhinea/tinydroid)** | ★ 2.3k | 免虚拟机单进程运行 Android 11 的轻量兼容层，实测平均仅占 25MB 内存。 | [社区解读 →](https://gitlike.app/repo/zhinea/tinydroid) |
-| 10 | **[thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)** | ★ 5.2k | 纯 Rust 复刻微信协议的独立客户端与 CLI/API（非官方有封号风险，慎用主力号）。 | [社区解读 →](https://gitlike.app/repo/thisnick/agent-wechat) |
+| 01 | **[poteto/noodle](https://github.com/poteto/noodle)** | ★ 2.7k | Go 编写的无状态多 Agent 编排器，明文落盘防死循环，配套 `pstack` 录屏验收。 | [社区解读 →](https://gitlike.app/repo/poteto/noodle) |
+| 02 | **[dkaraush/tinyasr](https://github.com/dkaraush/tinyasr)** | ★ 10.5k | Telegram 开源 34MB INT4 离线语音识别库（75 语种含简繁中文，Apache-2.0）。 | [社区解读 →](https://gitlike.app/repo/dkaraush/tinyasr) |
+| 03 | **[OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)** | ★ 27.8k | 面壁开源 35B-A3B 全双工多模态 Agent 模型，量化后 7.58G 内存可跑 M4 iPad。 | [社区解读 →](https://gitlike.app/repo/OpenBMB/MiniCPM-o) |
+| 04 | **[h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)** | ★ 46.8k | Rust + V8 驱动的 AI Agent 无头浏览器，比传统 Chrome 快近 10 倍，兼容 MCP。 | [社区解读 →](https://gitlike.app/repo/h4ckf0r0day/obscura) |
+| 05 | **[shinyobjectz/raea](https://github.com/shinyobjectz/raea)** | ★ 8.7k | React/TS + Rust/Bevy 本机 GPU 视频与 3D 渲染引擎，改一处代码多尺寸同步重渲。 | [社区解读 →](https://gitlike.app/repo/shinyobjectz/raea) |
+| 06 | **[wyzowl/sfx-kit](https://github.com/wyzowl/sfx-kit)** | ★ 1.1k | 320 个 CC0 免费商用无损 WAV 音效，附给 AI 读取的卡点、避让与混音元数据。 | [社区解读 →](https://gitlike.app/repo/wyzowl/sfx-kit) |
+| 07 | **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** | ★ 3.2k | 不到 5MB 的安卓用户态 NT 内核，免 Root 免刷机在安卓平板/手机运行 Win11。 | [社区解读 →](https://gitlike.app/repo/everettjf/PocketNT) |
+| 08 | **[yetone/ichor](https://github.com/yetone/ichor)** | ★ 220 | 100% 纯 `.ichor` 自举的零 GC 系统语言，带 Octagon 静态合约证明与 Wasm32 后端。 | [社区解读 →](https://gitlike.app/repo/yetone/ichor) |
+| 09 | **[colombo-77/Trapman](https://github.com/colombo-77/Trapman)** | ★ 656 | 零依赖零 Token 的 AI 黑客迷宫蜜罐，实时生成 4.8 万台虚假主机消耗攻击预算。 | [社区解读 →](https://gitlike.app/repo/colombo-77/Trapman) |
+| 10 | **[Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat)** | ★ 67.6k | 图形化 PowerShell 脚本，一键清理 Win10/11 预装垃圾、广告遥测与 Copilot/Recall。 | [社区解读 →](https://gitlike.app/repo/Raphire/Win11Debloat) |
 
-👉 **查看 2026-12-30 当日主编专栏与完整去重榜单**：[https://gitlike.app/daily/2026-12-30](https://gitlike.app/daily/2026-12-30)
+👉 **查看 2026-12-31 当日主编专栏与完整去重榜单**：[https://gitlike.app/daily/2026-12-31](https://gitlike.app/daily/2026-12-31)
 
 ---
 
@@ -37,6 +37,7 @@
 
 ## 📚 历史归档
 
+- [2026-12-31（第 006 期）](./archive/2026-12/2026-12-31.md) — Noodle 无状态软件工厂、34MB 离线语音 TinyASR 与反烧 AI 黑客 41 亿 Token 的假迷宫（10 个精选项目）
 - [2026-12-30（第 005 期）](./archive/2026-12/2026-12-30.md) — pstack 软件工厂、50MB 跑安卓与大厂开源音视频模型的两副面孔（10 个精选项目）
 - [2026-12-29（第 004 期）](./archive/2026-12/2026-12-29.md) — 手机遥控编码 Agent、送审排雷与无 API 网站变 MCP（10 个精选项目）
 - [2026-12-28（第 003 期）](./archive/2026-12/2026-12-28.md) — 苹果 97MB 空间深度、纯规则打平小模型与产品 Skill（10 个精选项目）
